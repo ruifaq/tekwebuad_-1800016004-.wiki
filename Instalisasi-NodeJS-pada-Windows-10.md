@@ -25,5 +25,5 @@ Langkah - langkah instalisasi NodeJS sebagai berikut :
    pada perangkat kita.
 
 ***
-https://user-images.githubusercontent.com/62318423/76924698-c3dec480-6909-11ea-8d31-c60fceee3c8b.png
+![test](https://user-images.githubusercontent.com/62318423/76924698-c3dec480-6909-11ea-8d31-c60fceee3c8b.png)
 ***
