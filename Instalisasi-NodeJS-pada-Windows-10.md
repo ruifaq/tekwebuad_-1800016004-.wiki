@@ -15,7 +15,7 @@ Ekosistem perangkat yang digunakan :
 ***
 
 
-Langkah - langkahnya sebagai berikut : 
+Langkah - langkah instalisasi NodeJS sebagai berikut : 
 1. Download software NodeJs terlebih dahulu di https://nodejs.org/en/.
 2. Kemudian pilih yang recommanded for most users.
 3. Selanjutnya klik kanan pada software NodeJs yang sudah didownload, lalu klik install.
