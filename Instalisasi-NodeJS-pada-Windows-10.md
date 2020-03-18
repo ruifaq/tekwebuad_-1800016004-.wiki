@@ -8,6 +8,12 @@ Node.js bersifat non-blocking. Maksud dari Blocking sendiri adalah bahwa suatu k
 
 
 ***
+Ekosistem perangkat yang digunakan :
+1. OS Name	      : Microsoft Windows 10 Home Single Language
+1. Version	      : 10.0.18363 Build 18363
+1. System Type        : x64-based PC
+***
+
 
 Langkah - langkahnya sebagai berikut : 
 1. Download software NodeJs terlebih dahulu di https://nodejs.org/en/.
