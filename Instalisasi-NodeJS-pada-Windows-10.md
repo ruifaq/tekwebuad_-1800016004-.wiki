@@ -13,6 +13,8 @@ Ekosistem perangkat yang digunakan :
 1. Version	      : 10.0.18363 Build 18363
 1. System Type        : x64-based PC
 ***
+https://user-images.githubusercontent.com/62318423/76924698-c3dec480-6909-11ea-8d31-c60fceee3c8b.png
+***
 
 
 Langkah - langkahnya sebagai berikut : 
@@ -23,3 +25,5 @@ Langkah - langkahnya sebagai berikut :
 5. Jangan lupa masuk ke dalam cmd dengan cara windows + r atau ketik saja cmd pada windows search.
 6. Setelah membuka cmd, kita coba masukkan node hal ini bertujuan untuk mengetahui apakah NodeJs sudah terinstal
    pada perangkat kita.
+
+***
