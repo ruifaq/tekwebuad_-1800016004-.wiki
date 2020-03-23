@@ -9,6 +9,8 @@ Langkah langkah istalasi Angular :
 1. Kemudian enter dan tunggu hingga aplikasi selesai terinstal.
 
 Langkah - langkah membuat projek baru angular :
+![1](https://user-images.githubusercontent.com/62318423/77295729-0d1f8180-6d19-11ea-842d-0040fc184978.png)
+
 
 
 ***
