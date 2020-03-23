@@ -40,7 +40,8 @@ Langkah - langkah membuat projek baru angular :
 
 ![8](https://user-images.githubusercontent.com/62318423/77295976-6a1b3780-6d19-11ea-8ec2-cbb332ab0273.png)
 
-8. 
+8. Ini adalah file tambahan yang diberi nama halaman-utama.html.
+
 ![9](https://user-images.githubusercontent.com/62318423/77295984-6d162800-6d19-11ea-9cb4-5a48b3d3cece.png)
 
 
