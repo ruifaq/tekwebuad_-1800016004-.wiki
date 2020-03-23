@@ -12,7 +12,7 @@ Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat seb
 
 ![10](https://user-images.githubusercontent.com/62318423/77301743-c767b680-6d22-11ea-9c9a-53aafb9492a1.png)
 ***
-Langkah langkah istalasi Angular :
+Langkah langkah instalasi Angular :
 1. Sudah memasang aplikasi NodeJS
 1. Kemudian masuk kedalam windows R – cmd
 1. Kemudian npm install -g @angular/cli
