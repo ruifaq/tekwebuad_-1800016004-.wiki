@@ -1,6 +1,16 @@
 
 ***
+Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya :
+1. git init
+1. git status
+1. git add .
+1. git status
+1. git commit  -m "tekweb1800016004"
+1. git remote add origin https://github.com/ruifaq/tekwebuad_-1800016004-.git
+1. git push -u origin master
 
+
+![10](https://user-images.githubusercontent.com/62318423/77301743-c767b680-6d22-11ea-9c9a-53aafb9492a1.png)
 ***
 Langkah langkah istalasi Angular :
 1. Sudah memasang aplikasi NodeJS
