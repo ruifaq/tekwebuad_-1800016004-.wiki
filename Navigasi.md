@@ -1,3 +1,6 @@
+
+***
+
 Langkah - langkah membuat navigasi pada Angular :
 1. Pertama kita masuk ke dalam folder projek yang sudah kita buat sebelumnya yaitu tekweb1800016004, lalu masuk kedalam Git Bash dan masukkan perintah Praktikum03 --module=app
 
@@ -32,4 +35,7 @@ Langkah - langkah membuat navigasi pada Angular :
 7. Dan ini adalah tampilan dari halaman utama yang mana setiap menu dibawah mempunyai menu masing - masing, tetapi belum semua menu tersedia karena waktu pengerjaan yang terbatas.
 
 ![7](https://user-images.githubusercontent.com/62318423/77914707-87737700-72c0-11ea-8e06-5daa4c46e2bf.png)
+
+***
+
 
